@@ -29,8 +29,9 @@
       <nav class="desktop-nav" aria-label="التنقل الرئيسي">
         <ul class="nav-links">
           <li><a href="index.html" class="nav-item" data-i18n="nav_home">الرئيسية</a></li>
-          <li><a href="skills.html" class="nav-item active" data-i18n="nav_skills">مهارات</a></li>
-          <li><a href="fav.html" class="nav-item" data-i18n="nav_favorites">⭐ المفضلة</a></li>
+          <li><a href="index.html#moaz" class="nav-item" data-i18n="nav_islamic">الإيمان والدين</a></li>
+          <li><a href="index.html#self-dev" class="nav-item" data-i18n="nav_self_dev">تطوير الذات</a></li>
+          <li><a href="fav.html" class="nav-item" data-i18n="nav_favorites">⭐ الأكثر تفضيلاً</a></li>
           <li><a href="right-sidebar.html" class="nav-item" data-i18n="nav_podcast">بودكاست</a></li>
           <li><a href="left-sidebar.html" class="nav-item" data-i18n="nav_tips">نصائح ومقالات</a></li>
           <li><a href="no-sidebar.html" class="nav-item" data-i18n="nav_books">كتب</a></li>
@@ -74,11 +75,14 @@
     </div>
     <ul class="mobile-drawer-links">
       <li><a href="index.html" class="nav-item" data-i18n="nav_home">الرئيسية</a></li>
-      <li><a href="skills.html" class="nav-item active" data-i18n="nav_skills">مهارات</a></li>
-      <li><a href="fav.html" class="nav-item" data-i18n="nav_favorites">⭐ المفضلة</a></li>
+      <li><a href="index.html#moaz" class="nav-item" data-i18n="nav_islamic">الإيمان والدين</a></li>
+      <li><a href="index.html#self-dev" class="nav-item" data-i18n="nav_self_dev">تطوير الذات</a></li>
+      <li><a href="index.html#relationships" class="nav-item" data-i18n="nav_relationships">العلاقات والأسرة</a></li>
+      <li><a href="fav.html" class="nav-item" data-i18n="nav_favorites">⭐ الأكثر تفضيلاً</a></li>
       <li><a href="right-sidebar.html" class="nav-item" data-i18n="nav_podcast">بودكاست</a></li>
       <li><a href="left-sidebar.html" class="nav-item" data-i18n="nav_tips">نصائح ومقالات</a></li>
       <li><a href="no-sidebar.html" class="nav-item" data-i18n="nav_books">كتب</a></li>
+      <li><a href="skills.html" class="nav-item active" data-i18n="nav_skills">مهارات إضافية</a></li>
       <li><a href="comments.html" class="nav-item" data-i18n="nav_comments">التواصل والتعليقات</a></li>
     </ul>
     <div class="mobile-drawer-controls">
@@ -562,12 +566,11 @@
           <h3 class="footer-heading" data-i18n="footer_col_links">أقسام الموقع</h3>
           <ul class="footer-nav-list">
             <li><a href="index.html" data-i18n="nav_home">الرئيسية</a></li>
-            <li><a href="skills.html" data-i18n="nav_skills">مهارات العصر</a></li>
-            <li><a href="fav.html" data-i18n="nav_favorites">⭐ المفضلة</a></li>
+            <li><a href="fav.html" data-i18n="nav_favorites">⭐ الأكثر تفضيلاً</a></li>
             <li><a href="right-sidebar.html" data-i18n="nav_podcast">بودكاست</a></li>
             <li><a href="left-sidebar.html" data-i18n="nav_tips">نصائح ومقالات</a></li>
-            <li><a href="no-sidebar.html" data-i18n="nav_books">كتب ومراجع</a></li>
-            <li><a href="comments.html" data-i18n="nav_comments">التواصل والتعليقات</a></li>
+            <li><a href="no-sidebar.html" data-i18n="nav_books">كتب</a></li>
+            <li><a href="skills.html" data-i18n="nav_skills">مهارات إضافية</a></li>
           </ul>
         </div>
 
@@ -625,6 +628,8 @@
   </footer>
 
   <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.min.js"></script>
+  <script src="assets/js/supabase.js"></script>
   <script src="assets/js/videos.js"></script>
   <script src="assets/js/i18n.js"></script>
   <script src="assets/js/app.js"></script>
